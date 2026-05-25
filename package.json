@@ -1,0 +1,42 @@
+{
+  "name": "snake-game-io",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "android:emu": "powershell -ExecutionPolicy Bypass -File scripts/run-emulator.ps1",
+    "emulator": "emulator -avd Pixel_7",
+    "ios": "expo run:ios",
+    "prebuild": "expo prebuild --platform android",
+    "build:apk": "powershell -ExecutionPolicy Bypass -File scripts/build-apk.ps1",
+    "build:apk:debug": "powershell -ExecutionPolicy Bypass -File scripts/build-apk.ps1 -Debug",
+    "build:apk:phone": "powershell -ExecutionPolicy Bypass -File scripts/build-apk.ps1",
+    "build:apk:cloud": "eas build --platform android --profile preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "babel-preset-expo": "~56.0.0",
+    "expo": "~56.0.3",
+    "expo-file-system": "~56.0.7",
+    "expo-haptics": "~56.0.3",
+    "expo-image-manipulator": "~56.0.13",
+    "expo-image-picker": "~56.0.12",
+    "expo-linear-gradient": "~56.0.4",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-gesture-handler": "~2.31.1",
+    "react-native-reanimated": "4.3.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-svg": "15.15.4",
+    "react-native-worklets": "0.8.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~19.2.0",
+    "typescript": "^5.3.3"
+  },
+  "private": true
+}

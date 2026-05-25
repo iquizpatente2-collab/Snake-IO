@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Queen Cobra Zainab",
+    "slug": "snake-game-io",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1035"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.snakegame.io"
+    },
+    "android": {
+      "icon": "./assets/icon.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#5b21b6"
+      },
+      "package": "com.snakegame.io",
+      "versionCode": 4,
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Snake IO to pick a face photo for your snake head.",
+          "cameraPermission": "Allow Snake IO to take a photo for your snake head face."
+        }
+      ]
+    ]
+  }
+}
